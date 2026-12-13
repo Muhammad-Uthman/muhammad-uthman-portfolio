@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Uthman's personal portfolio - Software Developer and AI/ML Engineer.">
+    <title>Muhammad Uthman | Personal Portfolio</title>
+    <link rel="icon" type="image/png" href="images/favicon.jpeg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="logo" href="#home">MUK<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#hero" class="nav-link">Profile</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a class="nav-cta" href="#contact">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HOME SECTION: IMAGE 1 ==================== -->
+        <section class="home-section" id="home">
+            <div class="container home-grid">
+                <div class="home-copy">
+                    <span class="eyebrow"><span class="status-dot"></span> WELCOME TO MY PORTFOLIO</span>
+                    <h1>Ideas become <span>digital reality.</span></h1>
+                    <p class="home-description">
+                        Welcome! I'm Muhammad Uthman. I enjoy exploring technology,
+                        learning new skills and creating useful digital experiences.
+                    </p>
+                    <div class="home-actions">
+                        <a class="btn btn-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a>
+                        <a class="btn btn-outline" href="#about">Get to know me</a>
+                    </div>
+                    <div class="home-socials">
+                        <span>CONNECT WITH ME</span>
+                        <!-- EDIT: Replace the sample social URLs with your real profile links. -->
+                        <a href="https://github.com/Muhammad-Uthman" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/MUHAMMAD USMAN" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://x.com/MUHAMMA15922360" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.instagram.com/muhammad_uthmn" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="home-image-wrap">
+                    <div class="image-glow"></div>
+                    <img src="images/image1.jpeg" alt="Muhammad Uthman standing in a modern office" class="home-image">
+                    <div class="image-note">
+                        <span class="note-icon"><i class="fa-solid fa-code"></i></span>
+                        <span><strong>Learning. Building.</strong><small>Growing every day.</small></span>
+                    </div>
+                    <span class="home-image-ring"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== HERO / PROFILE SECTION: IMAGE 2 ==================== -->
+        <section class="hero-section section-space" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-image-wrap">
+                    <img src="images/image2.jpeg" alt="Muhammad Uthman working on a laptop" class="hero-image">
+                    <div class="hero-image-caption"><i class="fa-solid fa-laptop-code"></i> Building with purpose</div>
+                </div>
+
+                <div class="hero-copy">
+                    <span class="section-kicker">HELLO, I'M MUHAMMAD UTHMAN</span>
+                    <h2>Software Developer <span>&amp; AI/ML Engineer</span></h2>
+                    <p>
+                        I am passionate about technology and interested in building
+                        modern websites, mobile applications and intelligent digital
+                        solutions that solve real problems.
+                    </p>
+                    <p class="muted-copy">
+                        I believe in continuous learning, practical experience,
+                        creativity and using technology to make a positive impact.
+                    </p>
+                    <div class="hero-tags">
+                        <span><i class="fa-solid fa-laptop-code"></i> Web Development</span>
+                        <span><i class="fa-solid fa-brain"></i> Artificial Intelligence</span>
+                        <span><i class="fa-solid fa-lightbulb"></i> Innovation</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#contact">Hire / Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+                        <!-- EDIT: Add your CV file in the project and update this path. -->
+                        <a class="btn btn-outline" href="files/Muhammad_Usman_CV.pdf" target="_blank">View CV <i class="fa-solid fa-file-arrow-down"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT ==================== -->
+        <section class="about-section section-space" id="about">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">A LITTLE ABOUT ME</span>
+                    <h2>Curious mind. <span>Creative builder.</span></h2>
+                    <p>Technology is my learning journey and my way of creating useful solutions.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-mark"><i class="fa-solid fa-user-astronaut"></i></div>
+                    <div>
+                        <h3>Who am I?</h3>
+                        <p>
+                            I am an aspiring software developer and AI/ML engineer with an
+                            interest in web and mobile app development, artificial intelligence,
+                            UI/UX design, data and emerging technologies. I enjoy turning ideas
+                            into practical projects and improving my skills through consistent practice.
+                        </p>
+                        <p>
+                            My goal is to grow as a technology professional and build solutions
+                            that are accessible, useful and impactful.
+                        </p>
+                        <!-- EDIT: Replace this paragraph with your own personal story if you wish. -->
+                        <a class="text-link" href="#contact">Let's work together <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SKILLS ==================== -->
+        <section class="skills-section section-space" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">WHAT I'M LEARNING & BUILDING</span>
+                    <h2>My <span>Skills & Interests</span></h2>
+                   <!-- <p>Edit these skill labels to match your current experience honestly.</p>
+                </div>-->
+
+                <div class="skills-grid">
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-brands fa-html5"></i></span><h3>HTML5</h3><p>Web structure</p><span class="skill-level">Learning / Practising</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-brands fa-css3-alt"></i></span><h3>CSS3</h3><p>Styling & responsive design</p><span class="skill-level">Learning / Practising</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-brands fa-js"></i></span><h3>JavaScript</h3><p>Web interactivity</p><span class="skill-level">Learning / Practising</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-brands fa-python"></i></span><h3>Python</h3><p>Programming fundamentals</p><span class="skill-level">Learning</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-brands fa-react"></i></span><h3>React</h3><p>Frontend development</p><span class="skill-level">Currently learning</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-brain"></i></span><h3>AI & Machine Learning</h3><p>Intelligent solutions</p><span class="skill-level">Developing knowledge</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></span><h3>UI/UX Design</h3><p>User-focused design</p><span class="skill-level">Interest / Practising</span></article>
+                    <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-chart-column"></i></span><h3>Data Analysis</h3><p>Excel & data insights</p><span class="skill-level">Interest / Practising</span></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+        <section class="projects-section section-space" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">SELECTED WORK</span>
+                    <h2>Projects I'm <span>Working On</span></h2>
+                    <p>Click to View my Projects.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-art project-art-blue"><i class="fa-solid fa-seedling"></i></div>
+                        <div class="project-body">
+                            <span class="project-type">AGRICULTURE TECHNOLOGY</span>
+                            <h3>AgriTech Platform</h3>
+                            <p>A concept for helping farmers access useful farming information, market connections and digital tools.</p>
+                            <div class="project-tools"><span>Web</span><span>Technology</span><span>Innovation</span></div>
+                            <!-- EDIT: Replace # with your live project URL when available. -->
+                            <a class="text-link" href="#" target="_blank" rel="noopener">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-art project-art-gold"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <div class="project-body">
+                            <span class="project-type">DIGITAL SERVICES</span>
+                            <h3>VTU Service Dashboard</h3>
+                            <p>A dashboard concept for managing airtime, data subscriptions, wallet activities and transactions.</p>
+                            <div class="project-tools"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a class="text-link" href="#" target="_blank" rel="noopener">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-art project-art-sky"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="project-body">
+                            <span class="project-type">VERIFICATION</span>
+                            <h3>Verification Platform</h3>
+                            <p>A project concept focused on helping people check information and build trust in digital services.</p>
+                            <div class="project-tools"><span>Web App</span><span>Security</span><span>Learning</span></div>
+                            <a class="text-link" href="#" target="_blank" rel="noopener">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EDUCATION ==================== -->
+        <section class="education-section section-space" id="education">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">MY LEARNING JOURNEY</span>
+                    <h2>Education & <span>Development</span></h2>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2024</span>
+                            <h3>Hassan Usman Katsina Polytechnic</h3>
+                            <p>Computer Science, DIPLOMA In Computer Science.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-date">KNOW</span>
+                            <h3>Self-Learning & Practical Projects</h3>
+                            <p>Web development, programming, AI/ML and other technology skills.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section class="contact-section section-space" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <span class="section-kicker">LET'S CONNECT</span>
+                    <h2>Have an idea? <span>Let's build it.</span></h2>
+                    <p>Have a project, collaboration or opportunity in mind? Send me a message.</p>
+
+                    
+                    <a class="contact-method" href="mailto:muhdusmanbkr@gmail.com"><span><i class="fa-regular fa-envelope"></i></span><div><small>Email me</small><strong>muhdusmanbkr@gmail.com</strong></div></a>
+                    <a class="contact-method" href="https://wa.me/2349060907666" target="_blank" rel="noopener"><span><i class="fa-brands fa-whatsapp"></i></span><div><small>WhatsApp</small><strong>+234 906 090 7666</strong></div></a>
+                    <div class="contact-method"><span><i class="fa-solid fa-location-dot"></i></span><div><small>Location</small><strong>Nigeria</strong></div></div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Send a message</h3>
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                    <button class="btn btn-primary form-submit" type="submit">Prepare message <i class="fa-solid fa-paper-plane"></i></button>
+                    <p class="form-note">This demo opens your email app. To receive messages directly on a website, connect a backend or form service later.</p>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="logo footer-logo" href="#home">MUK<span>.</span></a>
+            <p>Designed & developed by <strong>Muhammad Uthman</strong>.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/Muhammad-Uthman" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/MUHAMMAD USMAN" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://x.com/MUHAMMA15922360" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/muhammad_uthmn" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <small>© <span id="year"></span> Muhammad Uthman. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <script src="js/script.js"></script>
+</body>
+</html>
